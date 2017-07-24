@@ -1,6 +1,8 @@
 # Welcome to the devClub website wiki!
 
-This will be updated in the coming weeks!!!
+To get set up please read the [Developer Setup](https://github.com/umdevclub/devClub/wiki/Developer-Setup) page
+
+**This will be updated more in the coming weeks!!!**
 
 The website is using bootstrap, you can find out more information about that here:
 
