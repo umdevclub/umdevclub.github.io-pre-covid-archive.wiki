@@ -6,9 +6,9 @@ To begin contributing please read the [Contribution Guide](https://github.com/um
 
 ### TODO:
 
-*add instructions for logging issues to wiki
-*add guidelines for code reviews to wiki
-*assign someone the task of creating coding standards for the project and add them to wiki
+* add instructions for logging issues to wiki
+* add guidelines for code reviews to wiki
+* assign someone the task of creating coding standards for the project and add them to wiki
 
 **This will be updated more in the coming weeks!!!**
 
