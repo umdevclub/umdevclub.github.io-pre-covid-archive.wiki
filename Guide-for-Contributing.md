@@ -1,6 +1,6 @@
 ### Making Changes
 
-Next clone your copy of the repository to your local machine. This is where you'll be making changes. Anytime you want to make a change or experiment make a branch off of master. The branch should be named according to what you are working on. For example, if I was fixing the hamburger menu I would name my branch landon_menuAutoClose. You don't have to include your name if you don't want to but just by looking at the branch name you can see who made the change and get an idea of what the change will do.
+Anytime you want to make a change or experiment make a branch off of master. The branch should be named according to what you are working on. For example, if I was fixing the hamburger menu I would name my branch landon_menuAutoClose. You don't have to include your name if you don't want to but just by looking at the branch name you can see who made the change and get an idea of what the change will do.
 
 ### Committing
 
@@ -28,9 +28,10 @@ Ideally you want to make every major change a new commit but the last two lines 
 
 Eventually we will set up some MR (or PR if you prefer) templates so you can just base your merge requests off of that but until then you will be responsible for formatting them yourself. 
 
-First thing, **LINK TO YOUR ISSUE**!!! By putting ```Resolves #(issue number)``` at the beginning of your merge request that issue will be automatically resolved when the merge request is accepted. This greatly reduces the amount of maintenance that needs to be done on the project and is just a clean way to do things.
+First thing, **LINK TO YOUR ISSUE**!!! By putting ```Resolves #(issue number)``` at the beginning of your merge request that issue will be automatically resolved when the merge request is accepted. This greatly reduces the amount of maintenance that needs to be done on the project repo and is just a clean way to do things.
 
 From there you want to provide a brief description of the problem you are solving, the solution to that problem, your implementation of that solution, what you did to test the fix, and any reference images that may be needed.
 
 I know that seems like a lot but considering each one of these sections can be anywhere from 1 sentence to a full paragraph depending on the type of change and it's complexity it's a good habit to get into even for the smallest changes. It also makes it much easier for people to review your MR if it's easy to read and presents all this information well.
 
+Here is an example of a good MR starting point: 
