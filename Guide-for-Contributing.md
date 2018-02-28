@@ -34,4 +34,4 @@ From there you want to provide a brief description of the problem you are solvin
 
 I know that seems like a lot but considering each one of these sections can be anywhere from 1 sentence to a full paragraph depending on the type of change and it's complexity it's a good habit to get into even for the smallest changes. It also makes it much easier for people to review your MR if it's easy to read and presents all this information well.
 
-Here is an example of a good MR starting point: 
+Please see our PR template for a good PR starting point: [Pull Request Template](https://github.com/umdevclub/umdevclub.github.io/wiki/Pull-Request-Template)
