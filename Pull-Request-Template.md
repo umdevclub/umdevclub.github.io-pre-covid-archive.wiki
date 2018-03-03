@@ -1,6 +1,8 @@
-resolves (or part of) #(issue number)
+```
+resolves #(issue number)
 
 ## Problem
+
 (a brief description of the problem)
 
 ## Solution
@@ -18,3 +20,4 @@ resolves (or part of) #(issue number)
 ## Testing
 
 (This is where you outline what you did to confirm your changes work and don't break anything)
+```
