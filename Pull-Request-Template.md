@@ -1,3 +1,5 @@
+resolves (or part of) #(issue number)
+
 ## Problem
 (a brief description of the problem)
 
